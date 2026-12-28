@@ -2,7 +2,7 @@
 
 **Dilligence** ([dilligence.ia.br](https://dilligence.ia.br)) gets Brazilian clearance certificates (*certidões negativas*) for due diligence. Give it a CNPJ or CPF: it requests each certidão from the issuing body, waits for the slow ones, reads every PDF (result, validity, verification code) and flags what came back positive.
 
-This repository holds the setup for the hosted MCP server. There is nothing to install or run: your client connects to `https://dilligence.ia.br/mcp/app` (Streamable HTTP, OAuth). The user signs in with e-mail or Google; there is no key to paste. New accounts get 30 free certidões.
+This repository holds the setup for the hosted MCP server. There is nothing to install or run: your client connects to `https://dilligence.ia.br/mcp/app` (Streamable HTTP, OAuth). The user signs in with e-mail or Google; there is no key to paste. New accounts get 10 free certidões.
 
 ## Coverage
 
@@ -65,7 +65,7 @@ Account, credits (Stripe link the user pays), team and API keys have their own t
 
 ## Pricing
 
-1 credit = 1 certidão issued. Failures and reuse of the same CNPJ within 24 hours are free. Packs of 10 (R$ 80), 30 (R$ 200) and 80 (R$ 500).
+1 credit = 1 certidão issued. Failures and reuse of the same CNPJ within 24 hours are free. Packs of 20 (R$ 59.90), 50 (R$ 139.90) and 150 (R$ 389.90).
 
 ## Links
 

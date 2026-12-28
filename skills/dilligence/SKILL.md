@@ -9,7 +9,7 @@ metadata:
 
 # Dilligence
 
-Dilligence (dilligence.ia.br) gets the certidões a Brazilian due diligence needs. You give it CNPJs (and CPFs), it requests each certidão from the issuing body, waits for slow issuers, reads every PDF (result, validity, verification code) and tells you what came back positive. 1 credit = 1 certidão issued; failures and reuse of the same CNPJ within 24 h are free. New accounts get 30 free certidões.
+Dilligence (dilligence.ia.br) gets the certidões a Brazilian due diligence needs. You give it CNPJs (and CPFs), it requests each certidão from the issuing body, waits for slow issuers, reads every PDF (result, validity, verification code) and tells you what came back positive. 1 credit = 1 certidão issued; failures and reuse of the same CNPJ within 24 h are free. New accounts get 10 free certidões.
 
 - MCP (OAuth, the user signs in with e-mail or Google): `https://dilligence.ia.br/mcp/app`
 - Guide for agents: https://dilligence.ia.br/llms.txt
