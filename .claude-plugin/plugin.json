@@ -1,7 +1,7 @@
 {
   "name": "dilligence",
   "version": "0.1.0",
-  "description": "Brazilian company clearance certificates (certidões negativas by CNPJ or CPF) in one request: federal tax, labor, FGTS, federal and labor courts nationwide, plus São Paulo state, city and court. Fetched from the issuers, each PDF read, positives flagged. New accounts get 30 free certificates.",
+  "description": "Brazilian company clearance certificates (certidões negativas by CNPJ or CPF) in one request: federal tax, labor, FGTS, federal and labor courts nationwide, plus São Paulo state, city and court. Fetched from the issuers, each PDF read, positives flagged. New accounts get 10 free certificates.",
   "author": {
     "name": "PQG Ventures",
     "email": "bruno@pqgventures.com",
